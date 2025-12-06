@@ -1,0 +1,34 @@
+body{
+    background-color:  rgb(46, 45, 45);
+}
+nav {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgb(46, 45, 45);
+
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+
+.Nav-link {
+    text-decoration: none;  
+    font-weight: bold;
+    color: rgb(224, 221, 221);
+    
+}
+
+
+.logo {
+    text-decoration: none;
+    font-size: 300%;
+    font-family: fantasy;
+    font-weight: bold;
+    color: orangered;
+}

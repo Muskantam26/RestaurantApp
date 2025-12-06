@@ -1,0 +1,56 @@
+body{
+    background:none;
+}
+.Header{
+  
+   height: 500px;
+   width: 100%;
+   background-color: white;
+   
+}
+.header-img{
+    background-image: url("..//Images/header.avif");
+    height: 500px;
+    width: 100%;
+   
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.content{
+   color: orangered;
+   font-weight: bold;
+   text-align: center; 
+   padding-top: 50px;
+   
+ 
+}
+span{
+    color: white;
+}
+.offers{
+    color: white;
+    font-weight: normal;
+    text-align: center;
+
+}
+.order-now{
+    height: 40px;
+    width: 150px;
+   display: flex;
+   justify-content: center;
+   margin-left: 700px;
+   padding: 10px;
+   margin-top: 80px;
+   border-radius: 10px;
+   border: none;
+   outline: none;
+   background-color: orangered;
+   color: white;
+   font-weight: bold;
+   align-items: center;
+   
+}
+.order-now:hover{
+    background-color: white;
+    color: orangered;
+}
