@@ -1,11 +1,18 @@
 body{
-    background-color:  rgb(46, 45, 45);
+    background-color:  white;
+   
+  margin: 0;
+  padding: 0;
+
+
+    
 }
 nav {
     display: flex;
     justify-content: space-between; 
     align-items: center;
-    padding: 10px 20px;
+    padding: 10px 30px;
+   
     background-color: rgb(46, 45, 45);
 
 }
@@ -21,7 +28,12 @@ nav {
     text-decoration: none;  
     font-weight: bold;
     color: rgb(224, 221, 221);
+    transition: transfrom 3.4 ease;
     
+}
+.Nav-link:hover{
+    color: orangered;
+    transition: 1.1(scale);
 }
 
 

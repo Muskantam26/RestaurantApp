@@ -5,7 +5,8 @@ import { Route, Router,Routes } from "react-router-dom"
 import Register from "./Pages/Register"
 import Login from "./Pages/Login"
 import About from "./Pages/About"
-import Menu from "./Pages/Menu"
+import Footer from "./Pages/Footer"
+
 
 
 function App() {
@@ -22,9 +23,9 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/home" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/menu" element={<Menu />} />
+          <Route path="/about" element={<About />} />
         </Routes>
-
+<Footer/>
     </>
   )
 }

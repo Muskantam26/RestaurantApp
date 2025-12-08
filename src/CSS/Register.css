@@ -4,8 +4,9 @@
      background-size: cover;
    justify-content: center;   
   align-items: center;        
-  height: 100vh;           
+  /* height: 100vh;            */
   flex-direction: column;   
+  /* position: absolute; */
 }
 h1{
     color: white;
@@ -16,7 +17,7 @@ h1{
 .head{
     text-align: center;
     align-items: center;
-    margin-left: 90px;
+    /* margin-left: 90px; */
 }
 .reg{
     
